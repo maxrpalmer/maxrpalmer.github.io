@@ -1,2 +1,2 @@
-# maxrpalmer.github.io
+# Max Palmer
 My personal portfolio
